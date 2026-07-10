@@ -1,0 +1,257 @@
+.admin-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.72);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 16px;
+    animation: adminFadeIn 0.15s ease-out;
+}
+.admin-modal-overlay[hidden] {
+    display: none !important;
+}
+.admin-modal {
+    background: hsl(var(--card, 0 0% 100%));
+    border: 1px solid hsl(var(--border, 0 0% 85%));
+    border-radius: 12px;
+    padding: 24px;
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255,255,255,0.04);
+    animation: adminPopIn 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+}
+.admin-modal h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: hsl(var(--foreground, 0 0% 10%));
+    padding-right: 28px;
+}
+.admin-field {
+    margin-bottom: 14px;
+}
+.admin-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: hsl(var(--foreground, 0 0% 20%));
+}
+.admin-field input,
+.admin-field select,
+.admin-field textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid hsl(var(--border, 0 0% 80%));
+    border-radius: 8px;
+    background: hsl(var(--background, 0 0% 98%));
+    color: hsl(var(--foreground, 0 0% 10%));
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+.admin-field input:focus,
+.admin-field select:focus,
+.admin-field textarea:focus {
+    outline: none;
+    border-color: hsl(var(--primary, 220 90% 50%));
+    box-shadow: 0 0 0 3px hsl(var(--primary, 220 90% 50%) / 0.15);
+}
+.admin-field textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+.admin-modal-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}
+.admin-btn {
+    flex: 1;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid hsl(var(--border, 0 0% 80%));
+    background: transparent;
+    color: hsl(var(--foreground, 0 0% 10%));
+    transition: opacity 0.15s, background 0.15s;
+}
+.admin-btn-primary {
+    background: hsl(var(--primary, 220 90% 50%));
+    color: hsl(var(--primary-foreground, 0 0% 100%));
+    border: none;
+}
+.admin-btn:hover {
+    opacity: 0.85;
+}
+.admin-btn:active {
+    transform: scale(0.98);
+}
+.admin-empty {
+    text-align: center;
+    color: hsl(var(--muted-foreground, 0 0% 50%));
+    padding: 40px 0;
+    grid-column: 1 / -1;
+}
+.admin-toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: hsl(var(--card, 0 0% 100%));
+    border: 1px solid hsl(var(--border, 0 0% 85%));
+    border-radius: 8px;
+    padding: 12px 18px;
+    font-size: 14px;
+    z-index: 10000;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    animation: adminSlideUp 0.2s ease-out;
+}
+.admin-toast.error {
+    border-color: #c00;
+    color: #c00;
+}
+
+@keyframes adminFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes adminPopIn {
+    from { opacity: 0; transform: scale(0.95) translateY(8px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes adminSlideUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* Upload de imagem no modal admin */
+.admin-image-upload {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+}
+.admin-image-preview {
+    width: 84px;
+    height: 84px;
+    border-radius: 10px;
+    border: 1px solid hsl(var(--border, 0 0% 80%));
+    background: hsl(var(--muted, 0 0% 94%));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+.admin-image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.admin-image-placeholder {
+    font-size: 10px;
+    color: hsl(var(--muted-foreground, 0 0% 50%));
+    text-align: center;
+    padding: 4px;
+}
+.admin-image-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+.admin-image-file-input {
+    display: none;
+}
+.admin-image-btn,
+.admin-image-remove {
+    flex: none;
+    width: fit-content;
+    padding: 8px 14px;
+    font-size: 13px;
+}
+.admin-image-remove {
+    color: #c00;
+    border-color: #c00;
+}
+.admin-image-status {
+    font-size: 12px;
+    color: hsl(var(--muted-foreground, 0 0% 50%));
+    min-height: 16px;
+}
+.admin-image-status.erro {
+    color: #c00;
+}
+
+/* Marcadores de golos no modal de Resultados */
+.admin-marcadores-contador {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    background: hsl(var(--muted, 0 0% 94%));
+    color: hsl(var(--muted-foreground, 0 0% 50%));
+    display: inline-block;
+}
+.admin-marcadores-contador.ok {
+    background: rgba(30, 160, 90, 0.15);
+    color: #1ea05a;
+}
+.admin-marcadores-contador.aviso {
+    background: rgba(200, 0, 0, 0.1);
+    color: #c00;
+}
+.admin-marcadores-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.admin-marcadores-vazio {
+    font-size: 13px;
+    color: hsl(var(--muted-foreground, 0 0% 50%));
+    padding: 8px 0;
+}
+.admin-marcador-linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 8px;
+    align-items: center;
+}
+.admin-marcador-linha select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid hsl(var(--border, 0 0% 80%));
+    border-radius: 8px;
+    background: hsl(var(--background, 0 0% 98%));
+    color: hsl(var(--foreground, 0 0% 10%));
+    font-size: 13px;
+    font-family: inherit;
+}
+.admin-marcador-remover {
+    flex: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid hsl(var(--border, 0 0% 80%));
+    background: transparent;
+    color: #c00;
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+}
+.admin-marcador-remover:hover {
+    background: rgba(200, 0, 0, 0.08);
+}
+.admin-marcadores-add {
+    width: 100%;
+    padding: 9px;
+    font-size: 13px;
+}

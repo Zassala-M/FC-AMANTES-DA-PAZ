@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria | FC Amantes da Paz</title>
+    <meta name="description" content="Galeria de fotos do FC Amantes da Paz">
+    <meta property="og:title" content="Galeria | FC Amantes da Paz">
+    <meta name="author" content="Zassala Mario">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div id="root">
+        <div role="region" aria-label="Notifications (F8)" tabindex="-1" style="pointer-events: none;">
+            <ol tabindex="-1"
+                class="fixed top-0 z-[100] flex max-h-screen w-full flex-col-reverse p-4 sm:bottom-0 sm:right-0 sm:top-auto sm:flex-col md:max-w-[420px]">
+            </ol>
+        </div>
+        <section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text"
+            aria-atomic="false"></section>
+        <div class="min-h-screen bg-background">
+            <header class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-md border-b border-border/50">
+                <div class="container mx-auto px-4">
+                    <div class="flex items-center justify-between h-16 md:h-20"><a class="flex items-center gap-3 group"
+                            href="index.html">
+                            <div
+                                class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-primary flex items-center justify-center transition-transform group-hover:scale-110 overflow-hidden">
+                                <img src="logo.PNG" alt="Logo Clube" class="w-full h-full rounded-full object-cover">
+                            </div>
+                            <div class="hidden sm:block">
+                                <h1 class="text-lg md:text-xl font-display text-gold-gradient leading-tight">FC-AP</h1>
+                                <p class="text-[10px] md:text-xs text-muted-foreground uppercase tracking-widest">Desde
+                                    2018</p>
+                            </div>
+                        </a>
+                        <nav class="hidden lg:flex items-center gap-1"><a
+                                class="nav-link px-3 py-2 text-sm font-medium " href="index.html">Home</a><a
+                                class="nav-link px-3 py-2 text-sm font-medium " href="sobre.html">Sobre</a><a
+                                class="nav-link px-3 py-2 text-sm font-medium " href="jogadores.html">Jogadores</a><a
+                                class="nav-link px-3 py-2 text-sm font-medium " href="jogos.html">Jogos</a><a
+                                class="nav-link px-3 py-2 text-sm font-medium " href="resultados.html">Resultados</a><a
+                                class="nav-link px-3 py-2 text-sm font-medium "
+                                href="estatisticas.html">Estatísticas</a><a
+                                class="nav-link px-3 py-2 text-sm font-medium " href="premios.html">Prémios</a><a
+                                class="nav-link px-3 py-2 text-sm font-medium active text-primary"
+                                href="galeria.html">Galeria</a><a class="nav-link px-3 py-2 text-sm font-medium "
+                                href="contactos.html">Contactos</a></nav><button
+                            class="lg:hidden p-2 text-foreground hover:text-primary transition-colors"
+                            id="mobile-menu-btn" aria-label="Toggle menu"><svg xmlns="http://www.w3.org/2000/svg"
+                                width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="lucide lucide-menu">
+                                <line x1="4" x2="20" y1="12" y2="12"></line>
+                                <line x1="4" x2="20" y1="6" y2="6"></line>
+                                <line x1="4" x2="20" y1="18" y2="18"></line>
+                            </svg></button>
+                    </div>
+                    <div id="mobile-menu-panel"
+                        class="hidden lg:hidden absolute top-full left-0 right-0 bg-background border-b border-border/50 shadow-lg flex-col gap-1 px-2 pb-4 pt-2">
+                        <a class="nav-link block px-4 py-3 text-sm font-medium " href="index.html">Home</a><a
+                            class="nav-link block px-4 py-3 text-sm font-medium " href="sobre.html">Sobre</a><a
+                            class="nav-link block px-4 py-3 text-sm font-medium " href="jogadores.html">Jogadores</a><a
+                            class="nav-link block px-4 py-3 text-sm font-medium " href="jogos.html">Jogos</a><a
+                            class="nav-link block px-4 py-3 text-sm font-medium "
+                            href="resultados.html">Resultados</a><a
+                            class="nav-link block px-4 py-3 text-sm font-medium "
+                            href="estatisticas.html">Estatísticas</a><a
+                            class="nav-link block px-4 py-3 text-sm font-medium " href="premios.html">Prémios</a><a
+                            class="nav-link block px-4 py-3 text-sm font-medium active text-primary"
+                            href="galeria.html">Galeria</a><a class="nav-link block px-4 py-3 text-sm font-medium "
+                            href="contactos.html">Contactos</a></div>
+                </div>
+            </header>
+            <main class="pt-24 pb-16">
+                <div class="container mx-auto px-4">
+                    <div class="mb-12 text-center">
+                        <h2 class="text-3xl md:text-4xl font-display text-gold-gradient mb-4">Galeria</h2>
+                        <p class="text-muted-foreground max-w-2xl mx-auto">Momentos especiais do FC Amantes da Paz</p>
+                        <div class="section-divider mt-6"></div>
+                    </div>
+                    <div class="flex justify-center gap-2 mb-8" id="galeria-filtros">
+                        <button
+                            class="px-4 py-2 rounded-full text-sm font-medium transition-colors bg-primary text-primary-foreground"
+                            data-categoria="">Todas</button>
+                        <button
+                            class="px-4 py-2 rounded-full text-sm font-medium transition-colors bg-muted text-muted-foreground hover:bg-muted/80"
+                            data-categoria="Jogos">Jogos</button>
+                        <button
+                            class="px-4 py-2 rounded-full text-sm font-medium transition-colors bg-muted text-muted-foreground hover:bg-muted/80"
+                            data-categoria="Confraternizacoes">Confraternizações</button>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" id="galeria-grid">
+                        <p class="text-muted-foreground col-span-full text-center py-16">A carregar galeria...</p>
+                    </div>
+                </div>
+            </main>
+            <footer class="bg-card border-t border-border/50">
+                <div class="container mx-auto px-4 py-12">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <div class="space-y-4"><a class="flex items-center gap-3" href="index.html">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary flex items-center justify-center overflow-hidden">
+                                    <img src="logo.PNG" alt="Logo" class="w-full h-full object-cover">
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-display text-gold-gradient">FC-AP</h3>
+                                    <p class="text-xs text-muted-foreground uppercase tracking-widest">Desde 2018</p>
+                                </div>
+                            </a>
+                            <p class="text-sm text-muted-foreground">Unidos pelo futebol, unidos pela paz</p>
+                        </div>
+                        <div>
+                            <h4 class="font-display text-lg mb-4 text-primary">Links Rápidos</h4>
+                            <ul class="space-y-2">
+                                <li><a class="text-sm text-muted-foreground hover:text-primary transition-colors"
+                                        href="sobre.html">Sobre o Clube</a></li>
+                                <li><a class="text-sm text-muted-foreground hover:text-primary transition-colors"
+                                        href="jogadores.html">Jogadores</a></li>
+                                <li><a class="text-sm text-muted-foreground hover:text-primary transition-colors"
+                                        href="jogos.html">Agenda de Jogos</a></li>
+                                <li><a class="text-sm text-muted-foreground hover:text-primary transition-colors"
+                                        href="galeria.html">Galeria</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-display text-lg mb-4 text-primary">Contactos</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                        height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-mail w-4 h-4 text-primary mt-0.5">
+                                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                    </svg><a href="mailto:fcamantesdapaz@gmail.com"
+                                        class="text-sm text-muted-foreground hover:text-primary transition-colors">fcamantesdapaz@gmail.com</a>
+                                </li>
+                                <li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                        height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-phone w-4 h-4 text-primary mt-0.5">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                        </path>
+                                    </svg><a href="tel:+244 930 379 846"
+                                        class="text-sm text-muted-foreground hover:text-primary transition-colors">+244
+                                        930 379 846</a></li>
+                                <li class="flex items-start gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                        height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-map-pin w-4 h-4 text-primary mt-0.5">
+                                        <path
+                                            d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0">
+                                        </path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg><span class="text-sm text-muted-foreground">Quintalão da Tura, Capolo 2,
+                                        Luanda</span></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-display text-lg mb-4 text-primary">Redes Sociais</h4>
+                            <div class="flex gap-3"><a href="https://facebook.com/fcamantesdapaz" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground transition-colors"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-facebook">
+                                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z">
+                                        </path>
+                                    </svg></a><a href="https://instagram.com/fcamantesdapaz" target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="w-10 h-10 rounded-full bg-muted flex items-center justify-center text-muted-foreground hover:bg-primary hover:text-primary-foreground transition-colors"><svg
+                                        xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="lucide lucide-instagram">
+                                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                    </svg></a></div>
+                        </div>
+                    </div>
+                    <div class="mt-12 pt-8 border-t border-border/50">
+                        <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+                            <p class="text-sm text-muted-foreground text-center md:text-left">© 2026 FC Amantes da Paz.
+                                Todos os direitos reservados.</p>
+                            <div class="flex items-center gap-4"><a
+                                    class="text-xs text-muted-foreground hover:text-primary transition-colors"
+                                    href="login.html">Admin</a></div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="js/galeria.js" defer></script>
+    <script src="js/mobile-menu.js" defer></script>
+</body>
+
+</html>
